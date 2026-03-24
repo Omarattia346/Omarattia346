@@ -1,16 +1,35 @@
-## Hi there 👋
+# Hi, I'm Omar 👋
 
-<!--
-**Omarattia346/Omarattia346** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎯 A Data Analyst experienced in Power BI, SQL, Excel, and Python.
 
-Here are some ideas to get you started:
+Focused on transforming data into actionable insights for smarter decision-making.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 💻 Skills
+
+* Power BI
+* Excel
+* SQL
+* Python
+
+---
+
+## 📈 What I Do 
+
+**Exploratory Data Analysis (EDA)** :  Analyze datasets to identify patterns, trends, and key insights. 
+
+**Data Cleaning & Preparation**     :  Organize and structure raw data for efficient analysis. 
+
+**Data Analysis**                   :  Extract insights to support business decision-making. 
+
+**Data Visualization**              :  Create interactive dashboards and visuals to communicate insights effectively.
+
+---
+
+## 📫 Connect With Me
+
+* LinkedIn : https://www.linkedin.com/in/omarattia346
+* Mail     : Omarattia346@gmail.com
+
+---
