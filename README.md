@@ -1,8 +1,6 @@
 # Hi, I'm Omar 👋
 
-🎯 A Data Analyst experienced in Power BI, SQL, Excel, and Python.
-
-Focused on transforming data into actionable insights for smarter decision-making.
+🎯 A Data Analyst driven by the curiosity to dive deeper into data world and the passion to create clear visions through the data.
 
 ---
 
